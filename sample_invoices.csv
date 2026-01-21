@@ -1,0 +1,6 @@
+invoice_id,customer_name,total,currency,issued_at,email,address,city
+INV-1001,ООО Ромашка,12500,RUB,2026-01-21,info@romashka.ru,"ул. Ленина, 10",Москва
+INV-1002,ИП Иванов,8700,RUB,2026-01-20,ivanov@example.com,"пр. Мира, 7",Санкт-Петербург
+INV-1003,ЗАО Вектор,15490,RUB,2026-01-19,office@vector.ru,"ул. Гагарина, 15",Казань
+INV-1004,ООО Альфа,6200,RUB,2026-01-18,alpha@example.com,"ул. Победы, 3",Екатеринбург
+INV-1005,ООО Бета,9900,RUB,2026-01-17,beta@example.com,"ул. Советская, 25",Новосибирск
